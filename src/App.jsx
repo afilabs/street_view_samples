@@ -1,8 +1,8 @@
 import {BrowserRouter, Routes, Route, Link} from 'react-router';
 import {APIProvider} from '@vis.gl/react-google-maps';
 import StreetViewEmbed from './pages/StreetViewEmbed';
-// import StreetViewSimple from './pages/StreetViewSimple';
-// import StreetViewEvents from './pages/StreetViewEvents';
+import StreetViewSimple from './pages/StreetViewSimple';
+import StreetViewOverlays from './pages/StreetViewOverlays';
 
 function Home() {
   return (
@@ -11,7 +11,7 @@ function Home() {
       <ul>
         <li><Link to="/embed">Street View panorama</Link></li>
         <li><Link to="/simple">Map and Street View side by side</Link></li>
-        <li><Link to="/events">Street View events</Link></li>
+        <li><Link to="/overlays">Street View overlays</Link></li>
       </ul>
     </div>
   );
@@ -24,8 +24,8 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/embed" element={<StreetViewEmbed />} />
-          {/* <Route path="/simple" element={<StreetViewSimple />} />
-          <Route path="/events" element={<StreetViewEvents />} /> */}
+          <Route path="/simple" element={<StreetViewSimple />} />
+          <Route path="/overlays" element={<StreetViewOverlays />} />
         </Routes>
       </BrowserRouter>
     </APIProvider>

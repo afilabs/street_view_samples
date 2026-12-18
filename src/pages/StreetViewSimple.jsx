@@ -30,8 +30,9 @@ export default function StreetViewSimple() {
       <Map
         id="simple-map"
         mapId="DEMO_MAP_ID"
-        defaultCenter={{lat: 42.345573, lng: -71.098326}}
+        defaultCenter={{lat: 49.2747337, lng: -123.2520566}}
         defaultZoom={14}
+        pov={{heading: 21.21, pitch: 0}}
         style={{flex: 1, height: '100%'}}
       />
       <Panorama mapId="simple-map" />
